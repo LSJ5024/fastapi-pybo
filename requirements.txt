@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+pydantic==2.12.3
+pydantic-core==2.41.4
+alembic
+python-dotenv
+gunicorn
+psycopg2-binary
+passlib==1.7.4
+bcrypt==3.2.0
